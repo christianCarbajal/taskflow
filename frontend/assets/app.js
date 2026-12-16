@@ -51,7 +51,7 @@ function renderBoardColumns(tasks) {
 }
 
 async function deleteTask(id) {
-  const res = await fetch(`${API_BASE}/task/${id}`, { method: "DELETE" });
+  const res = await fetch(`${API_BASE}/tasks/${id}`, { method: "DELETE" });
   if (!res.ok) {
     console.error("Errore durante l'eliminazione");
     return;
